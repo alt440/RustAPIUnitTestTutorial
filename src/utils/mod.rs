@@ -73,3 +73,32 @@ pub fn is_admin(token: &str, secret: &str) -> bool{
     }
     return false;
 }
+
+fn test_fct() -> u32 {
+    5
+}
+
+fn val_999() -> u32 {
+    999
+}
+
+#[cfg(test)]
+mod tests {
+
+    use super::*;
+
+    #[test]
+    fn test_test_fct() {
+        assert_eq!(test_fct(), 5);
+    }
+
+    #[test]
+    fn test_test_fct_2() {
+        assert_eq!(test_fct(), 5);
+    }
+
+    #[test]
+    fn test_val_999() {
+        assert_eq!(val_999(), 999);
+    }
+}

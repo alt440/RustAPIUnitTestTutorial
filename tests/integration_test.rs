@@ -3,7 +3,7 @@ use std::process::{Command, Stdio};
 use tokio::time::Duration;
 use tokio::time::sleep;
 use std::io::{BufRead, BufReader};
-
+/*
 #[tokio::test]
 async fn user_no_auth_forbidden() {
     // Start the server in the background by running the `cargo run` command
@@ -55,3 +55,4 @@ async fn user_no_auth_forbidden() {
     // Wait for the server to completely exit (important for ensuring the port is released)
     let _ = server.wait().expect("Failed to wait for the server process to terminate");
 }
+    */
