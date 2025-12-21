@@ -20,6 +20,8 @@ jsonwebtoken = "8" # used for managing your JWT tokens
 dotenv = "0.15" # allows to manage your environment variables
 anyhow = "1.0" # gives you nice error stacks
 uuid = { version = "1", features = ["v4"] }
+deux = { version = "0.1.0", path = "deux" }
+bintest = { version = "0.1.0", path = "bintest" }
 
 [dev-dependencies]  # Dev dependencies for testing
 reqwest = { version = "0.11", features = ["blocking", "json"] }  # "blocking" for synchronous requests

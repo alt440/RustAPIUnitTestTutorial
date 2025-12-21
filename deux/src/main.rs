@@ -1,3 +1,5 @@
+pub mod bin;
+
 fn main() {
     let y = get_y();
     
